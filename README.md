@@ -3,6 +3,10 @@
 Personal [Morphe](https://morphe.software) patches for the Reolink Android app
 (`com.mcu.reolink`), built against **4.65.4.20261130** (versionCode 801).
 
+<a href="https://morphe.software/add-source?github=Woyken/reolink-morphe-patches">
+  <img src="https://raw.githubusercontent.com/MorpheApp/.github/main/profile/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
+</a>
+
 | Patch | What it does |
 | --- | --- |
 | **Hide Cloud Events** | Removes the Cloud Events shortcut and its red dot from the live view bottom bar. Cloud recording itself is untouched. |
@@ -32,9 +36,9 @@ java -jar morphe-desktop-*-all.jar patch \
 - The patches target the exact version above. The player classes
   (`com.android.bc.*`) are not obfuscated, but other code is, so a new Reolink
   release needs a fresh check.
-- The PiP fixes are lifecycle changes; they were compiled and verified in the
-  patched dex, but not exercised on a physical phone here.
 - Patching changes the APK signature, so Android requires uninstalling the
   official app before installing the patched build. That removes the app's
   local login state; sign in again afterwards.
+- The PiP fixes are lifecycle changes; they were compiled and verified in the
+  patched dex, but not exercised on a physical phone here.
 - Personal use. Not affiliated with or endorsed by Reolink or Morphe.
