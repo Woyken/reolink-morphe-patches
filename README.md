@@ -4,7 +4,7 @@ Personal [Morphe](https://morphe.software) patches for the Reolink Android app
 (`com.mcu.reolink`), built against **4.65.4.20261130** (versionCode 801).
 
 <a href="https://morphe.software/add-source?github=Woyken/reolink-morphe-patches">
-  <img src="https://raw.githubusercontent.com/MorpheApp/.github/main/profile/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
+  <img src="https://raw.githubusercontent.com/MorpheApp/morphe-patches-template/main/.github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
 | Patch | What it does |
