@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-19T10:29:41",
-  "description": "## [1.1.0](https://github.com/Woyken/woyken-morphe-patches/compare/v1.0.4...v1.1.0) (2026-12-19)\n\n### ✨ New Features\n\n* silence Google Phone call recording announcements ([d375a62](https://github.com/Woyken/woyken-morphe-patches/commit/d375a622106e72e7f88f8eca6a702f0b82c067e0))",
-  "download_url": "https://github.com/Woyken/woyken-morphe-patches/releases/download/v1.1.0/patches-1.1.0.mpp",
+  "created_at": "2026-12-19T11:12:47",
+  "description": "## [1.2.0](https://github.com/Woyken/woyken-morphe-patches/compare/v1.1.0...v1.2.0) (2026-12-19)\n\n### ✨ New Features\n\n* enable call recording in any location on Phone by Google ([475b06f](https://github.com/Woyken/woyken-morphe-patches/commit/475b06f3b95ae75a754d3824c45a4384418043bf))",
+  "download_url": "https://github.com/Woyken/woyken-morphe-patches/releases/download/v1.2.0/patches-1.2.0.mpp",
   "signature_download_url": "",
-  "version": "1.1.0"
+  "version": "1.2.0"
 }
