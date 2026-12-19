@@ -9,15 +9,16 @@ Personal [Morphe](https://morphe.software) patches for Android apps.
 ## Patches
 
 <!-- PATCHES_START -->
-> **[v1.1.0](https://github.com/Woyken/woyken-morphe-patches/releases/tag/v1.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**6 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.1.0](https://github.com/Woyken/woyken-morphe-patches/releases/tag/v1.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**7 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 <details>
-<summary><b>Phone by Google</b> (<code>com.google.android.dialer</code>) &mdash; 1 patch</summary>
+<summary><b>Phone by Google</b> (<code>com.google.android.dialer</code>) &mdash; 2 patches</summary>
 
 **Supported versions:** `Any version (experimental)`
 
 | Patch | Details |
 |---|---|
+| **Enable call recording** | Bypasses Phone by Google's country and location gates so the built-in call recorder is offered and usable in any location. This does not upload recordings anywhere; they stay on the device. Recording calls is regulated in many places, so check what is allowed where you live before using it. |
 | **Remove call recording announcements** | Replaces the spoken start and stop call-recording announcements with silence. Recording availability and the Record button are unchanged. Recording calls is regulated in many places, so check what is allowed where you live before using it. |
 
 </details>
@@ -47,12 +48,16 @@ Personal [Morphe](https://morphe.software) patches for Android apps.
 - Patching changes the APK signature, so Android requires uninstalling the
   official app before installing the patched build. That removes the app's
   local login state; sign in again afterwards.
-- **Phone by Google**: removing the announcements does not enable call
-  recording where Google hides it; the Record button must already be available
-  for you. Recording calls is regulated in many places, so check what is allowed
-  where you and the other party are. Adapted from
-  [Taknok/revanced-patches](https://github.com/Taknok/revanced-patches) (GPL-3.0);
-  see [NOTICE](NOTICE).
+- **Phone by Google**: **Enable call recording** bypasses the country/location
+  checks so the built-in recorder is offered, and **Remove call recording
+  announcements** silences the start/stop prompts. Recording calls is regulated
+  in many places, so check what is allowed where you and the other party are.
+  Adapted from [Taknok/revanced-patches](https://github.com/Taknok/revanced-patches)
+  and [arandomhooman/hoomans-morphe-patches](https://github.com/arandomhooman/hoomans-morphe-patches)
+  (GPL-3.0); see [NOTICE](NOTICE).
+- On phones where Google Phone is a system app, patching requires root or
+  Morphe's mount option. If you install a cloned package instead, set it as the
+  default Phone app in Android settings after installing.
 
 ## Build
 
