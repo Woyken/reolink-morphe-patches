@@ -1,0 +1,27 @@
+# Patches
+
+> Generated from `patches-list.json` — **v1.1.0** (`main`) · **6 patches** across **2 apps** · back to [README](README.md)
+
+---
+
+## Phone by Google (com.google.android.dialer)
+
+| Patch | Details |
+|---|---|
+| **Remove call recording announcements** | Replaces the spoken start and stop call-recording announcements with silence. Recording availability and the Record button are unchanged. Recording calls is regulated in many places, so check what is allowed where you live before using it. |
+
+---
+
+## Reolink (com.mcu.reolink)
+
+**Supported versions:** `4.65.4.20261130`
+
+| Patch | Details |
+|---|---|
+| **Fix PiP after lock** | Keeps the PiP stream alive when the screen is locked and makes the expand button reopen the live player after unlocking, instead of dismissing the window. |
+| **Hide Cloud Events** | Removes the Cloud Events button and its notification dot from the live view bottom bar. Cloud recording itself is untouched; this only removes the shortcut. |
+| **Hide Tap to Talk** | Removes the large Tap to Talk microphone and label from the live view. Two-way audio is not otherwise changed. |
+| **Hide alarm bell** | Removes the manual-alarm bell button from the PlayerV2 live view top bar. |
+| **Keep awake in PiP** | Prevents the screen from timing out while the picture-in-picture window exists. |
+
+---
