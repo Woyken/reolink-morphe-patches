@@ -32,3 +32,9 @@ Original author: Taknok. Ported to the Morphe patch API by Woyken.
 "Enable call recording" in arandomhooman/hoomans-morphe-patches
 (https://github.com/arandomhooman/hoomans-morphe-patches), licensed under
 GPL-3.0, and adds a bypass for the Call recording settings location gate.
+
+"Fix cloned DroidGuard crash" is ported from the DroidGuard connection repair
+in balu100/GoogleDialerEnableCallRecording
+(https://github.com/balu100/GoogleDialerEnableCallRecording) and
+Gagan-Pratap-S/GT-morphe-patches
+(https://github.com/Gagan-Pratap-S/GT-morphe-patches), both GPL-3.0.

@@ -9,16 +9,17 @@ Personal [Morphe](https://morphe.software) patches for Android apps.
 ## Patches
 
 <!-- PATCHES_START -->
-> **[v1.2.0](https://github.com/Woyken/woyken-morphe-patches/releases/tag/v1.2.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**7 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.2.0](https://github.com/Woyken/woyken-morphe-patches/releases/tag/v1.2.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**8 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 <details>
-<summary><b>Phone by Google</b> (<code>com.google.android.dialer</code>) &mdash; 2 patches</summary>
+<summary><b>Phone by Google</b> (<code>com.google.android.dialer</code>) &mdash; 3 patches</summary>
 
 **Supported versions:** `Any version (experimental)`
 
 | Patch | Details |
 |---|---|
 | **Enable call recording** | Bypasses Phone by Google's country and location gates so the built-in call recorder is offered and usable in any location. This does not upload recordings anywhere; they stay on the device. Recording calls is regulated in many places, so check what is allowed where you live before using it. |
+| **Fix cloned DroidGuard crash** | Stops Google Phone clones from crashing with a DroidGuard package-verification SecurityException after starting a call. Use this when patching a renamed/cloned Phone package on a non-rooted device. |
 | **Remove call recording announcements** | Replaces the spoken start and stop call-recording announcements with silence. Recording availability and the Record button are unchanged. Recording calls is regulated in many places, so check what is allowed where you live before using it. |
 
 </details>
@@ -57,7 +58,11 @@ Personal [Morphe](https://morphe.software) patches for Android apps.
   (GPL-3.0); see [NOTICE](NOTICE).
 - On phones where Google Phone is a system app, patching requires root or
   Morphe's mount option. If you install a cloned package instead, set it as the
-  default Phone app in Android settings after installing.
+  default Phone app in Android settings after installing, disable the stock
+  Phone app (otherwise Android may launch its in-call screen too), and include
+  **Fix cloned DroidGuard crash**. The clone fix stops DroidGuard's package
+  verification from killing the process with `FATAL EXCEPTION: DG` after a call
+  starts.
 
 ## Build
 

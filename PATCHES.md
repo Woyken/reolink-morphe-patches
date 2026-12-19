@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.2.0** (`main`) · **7 patches** across **2 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.2.0** (`main`) · **8 patches** across **2 apps** · back to [README](README.md)
 
 ---
 
@@ -11,6 +11,7 @@
 | Patch | Details |
 |---|---|
 | **Enable call recording** | Bypasses Phone by Google's country and location gates so the built-in call recorder is offered and usable in any location. This does not upload recordings anywhere; they stay on the device. Recording calls is regulated in many places, so check what is allowed where you live before using it. |
+| **Fix cloned DroidGuard crash** | Stops Google Phone clones from crashing with a DroidGuard package-verification SecurityException after starting a call. Use this when patching a renamed/cloned Phone package on a non-rooted device. |
 | **Remove call recording announcements** | Replaces the spoken start and stop call-recording announcements with silence. Recording availability and the Record button are unchanged. Recording calls is regulated in many places, so check what is allowed where you live before using it. |
 
 ---
