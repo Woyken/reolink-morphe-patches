@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-14T09:45:00",
-  "description": "Reolink 4.65.4.20261130: hide Cloud Events and Tap to Talk, keep the screen awake in PiP, and fix PiP recovery after locking the phone.",
-  "download_url": "https://github.com/Woyken/woyken-morphe-patches/releases/download/v1.0.4/patches-1.0.4.mpp",
+  "created_at": "2026-12-19T10:29:41",
+  "description": "## [1.1.0](https://github.com/Woyken/woyken-morphe-patches/compare/v1.0.4...v1.1.0) (2026-12-19)\n\n### ✨ New Features\n\n* silence Google Phone call recording announcements ([d375a62](https://github.com/Woyken/woyken-morphe-patches/commit/d375a622106e72e7f88f8eca6a702f0b82c067e0))",
+  "download_url": "https://github.com/Woyken/woyken-morphe-patches/releases/download/v1.1.0/patches-1.1.0.mpp",
   "signature_download_url": "",
-  "version": "1.0.4"
+  "version": "1.1.0"
 }
