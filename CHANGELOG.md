@@ -1,3 +1,9 @@
+## [1.2.0](https://github.com/Woyken/woyken-morphe-patches/compare/v1.1.0...v1.2.0) (2026-12-19)
+
+### ✨ New Features
+
+* enable call recording in any location on Phone by Google ([475b06f](https://github.com/Woyken/woyken-morphe-patches/commit/475b06f3b95ae75a754d3824c45a4384418043bf))
+
 ## [1.1.0](https://github.com/Woyken/woyken-morphe-patches/compare/v1.0.4...v1.1.0) (2026-12-19)
 
 ### ✨ New Features

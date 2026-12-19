@@ -9,7 +9,7 @@ Personal [Morphe](https://morphe.software) patches for Android apps.
 ## Patches
 
 <!-- PATCHES_START -->
-> **[v1.1.0](https://github.com/Woyken/woyken-morphe-patches/releases/tag/v1.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**7 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.2.0](https://github.com/Woyken/woyken-morphe-patches/releases/tag/v1.2.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**7 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 <details>
 <summary><b>Phone by Google</b> (<code>com.google.android.dialer</code>) &mdash; 2 patches</summary>
