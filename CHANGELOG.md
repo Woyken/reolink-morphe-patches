@@ -1,3 +1,9 @@
+## [1.3.0](https://github.com/Woyken/woyken-morphe-patches/compare/v1.2.0...v1.3.0) (2026-12-19)
+
+### ✨ New Features
+
+* fix DroidGuard crash in Google Phone clones ([8ab4687](https://github.com/Woyken/woyken-morphe-patches/commit/8ab4687e791de7b2aac096c8dd6d7b1790e533b4))
+
 ## [1.2.0](https://github.com/Woyken/woyken-morphe-patches/compare/v1.1.0...v1.2.0) (2026-12-19)
 
 ### ✨ New Features
