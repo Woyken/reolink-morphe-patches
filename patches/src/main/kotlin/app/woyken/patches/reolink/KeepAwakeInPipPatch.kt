@@ -1,4 +1,4 @@
-package app.woyken.reolink
+package app.woyken.patches.reolink
 
 import app.morphe.patcher.patch.resourcePatch
 

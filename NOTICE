@@ -19,3 +19,11 @@ provided that such references:
 - Are accurate, factual, and non-misleading;
 - Do not suggest authorship by the Morphe project; and
 - Appear only in a secondary or descriptive context, not as part of the product or project name.
+
+Third-party patch attribution
+-----------------------------
+
+"Remove call recording announcements" is adapted from the ReVanced patch
+"Call recording announcements remover" in Taknok/revanced-patches
+(https://github.com/Taknok/revanced-patches), licensed under GPL-3.0.
+Original author: Taknok. Ported to the Morphe patch API by Woyken.
