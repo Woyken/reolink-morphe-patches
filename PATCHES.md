@@ -6,6 +6,8 @@
 
 ## Phone by Google (com.google.android.dialer)
 
+**Supported versions:** `Any version (experimental)`
+
 | Patch | Details |
 |---|---|
 | **Remove call recording announcements** | Replaces the spoken start and stop call-recording announcements with silence. Recording availability and the Record button are unchanged. Recording calls is regulated in many places, so check what is allowed where you live before using it. |

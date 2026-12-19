@@ -6,45 +6,53 @@ Personal [Morphe](https://morphe.software) patches for Android apps.
   <img src="https://raw.githubusercontent.com/MorpheApp/morphe-patches-template/main/.github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
-## Reolink
+## Patches
 
-Patches for the Reolink Android app (`com.mcu.reolink`), built against
-**4.65.4.20261130** (versionCode 801).
+<!-- PATCHES_START -->
+> **[v1.1.0](https://github.com/Woyken/woyken-morphe-patches/releases/tag/v1.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**6 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-| Patch | What it does |
-| --- | --- |
-| **Hide Cloud Events** | Removes the Cloud Events shortcut and its red dot from the live view bottom bar. Cloud recording itself is untouched. |
-| **Hide Tap to Talk** | Removes the large Tap to Talk microphone and label from the live view. |
+<details>
+<summary><b>Phone by Google</b> (<code>com.google.android.dialer</code>) &mdash; 1 patch</summary>
+
+**Supported versions:** `Any version (experimental)`
+
+| Patch | Details |
+|---|---|
+| **Remove call recording announcements** | Replaces the spoken start and stop call-recording announcements with silence. Recording availability and the Record button are unchanged. Recording calls is regulated in many places, so check what is allowed where you live before using it. |
+
+</details>
+
+<details>
+<summary><b>Reolink</b> (<code>com.mcu.reolink</code>) &mdash; 5 patches</summary>
+
+**Supported versions:** `4.65.4.20261130`
+
+| Patch | Details |
+|---|---|
+| **Fix PiP after lock** | Keeps the PiP stream alive when the screen is locked and makes the expand button reopen the live player after unlocking, instead of dismissing the window. |
+| **Hide Cloud Events** | Removes the Cloud Events button and its notification dot from the live view bottom bar. Cloud recording itself is untouched; this only removes the shortcut. |
+| **Hide Tap to Talk** | Removes the large Tap to Talk microphone and label from the live view. Two-way audio is not otherwise changed. |
 | **Hide alarm bell** | Removes the manual-alarm bell button from the PlayerV2 live view top bar. |
-| **Keep awake in PiP** | Sets `keepScreenOn` on the PiP activity layout, so the screen does not time out while the floating window exists. |
-| **Fix PiP after lock** | Stops the PiP activity from tearing down its stream on `ACTION_SCREEN_OFF`, and keeps `mIsNeedToGoPreview` true in `onStop()`, so expanding after an unlock reopens the live player instead of dismissing it. |
+| **Keep awake in PiP** | Prevents the screen from timing out while the picture-in-picture window exists. |
 
-Notes:
+</details>
 
-- The Reolink patches target the exact version above. The player classes
+<!-- PATCHES_END -->
+
+## Notes
+
+- **Reolink** patches target the exact version listed above. The player classes
   (`com.android.bc.*`) are not obfuscated, but other code is, so a new Reolink
   release needs a fresh check.
 - Patching changes the APK signature, so Android requires uninstalling the
   official app before installing the patched build. That removes the app's
   local login state; sign in again afterwards.
-
-## Phone by Google
-
-Package: `com.google.android.dialer` (Google Phone / Google Dialer).
-The patch is a resource-string edit and is not pinned to a specific version.
-
-| Patch | What it does |
-| --- | --- |
-| **Remove call recording announcements** | Replaces the spoken "recording started" and "recording stopped" announcements with silence. Recording availability, the Record button and everything else in the app are unchanged. |
-
-Notes:
-
-- This does not enable call recording where Google hides it; the Record button
-  must already be available for you.
-- Recording calls is regulated in many places. You are responsible for
-  complying with the consent rules where you and the other party are.
-- Adapted from [Taknok/revanced-patches](https://github.com/Taknok/revanced-patches)
-  (GPL-3.0); see [NOTICE](NOTICE).
+- **Phone by Google**: removing the announcements does not enable call
+  recording where Google hides it; the Record button must already be available
+  for you. Recording calls is regulated in many places, so check what is allowed
+  where you and the other party are. Adapted from
+  [Taknok/revanced-patches](https://github.com/Taknok/revanced-patches) (GPL-3.0);
+  see [NOTICE](NOTICE).
 
 ## Build
 
